@@ -18,11 +18,18 @@ https://github.com/dasher/vanitygen/downloads
 4.1. cpuminer 실행명령어
 ./minerd -a scrypt -t 4 -s 6 -o http://127.0.0.1:9332 -O username:password
 
+Dependencies:
+	libcurl			http://curl.haxx.se/libcurl/
+	jansson			http://www.digip.org/jansson/
+		(jansson is included in-tree)
+sudo apt-get install libcurl4-gnutls-dev
 
 4.2. Stratum Proxy
 Stratum protocol is using python. If you do not have python-dev installed, run the following command,
 sudo apt-get install python-dev
 
+
+===> stratum proxy는 불필요
 Instructions from stratum-mining-proxy:
 
 Installation on Linux using Git
